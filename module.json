@@ -1,10 +1,11 @@
 {
-	"name": "no-cancel",
-	"author": "Leibeun",
-	"description": "Prevent accidental skill cancel",
-	"options": {
-		"cliName": "No Cancel",
-		"guiName": "<font color='#7E09FF'>No Cancel</font>&nbsp;"
-	},
-	"servers": [" "]
+    "name": "no-cancel",
+    "author": "Leibeun",
+    "description": "Prevent accidental skill cancel",
+    "options": {
+        "cliName": "No Cancel",
+        "guiName": "<font color='#7E09FF'>No Cancel</font>&nbsp;"
+    },
+    "servers": ["https://raw.githubusercontent.com/Leibeun/no-cancel/master/"],
+    "disableAutoUpdate": false
 }

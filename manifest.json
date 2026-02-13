@@ -1,7 +1,7 @@
 {
     "files": {
-        "index.js": "e8f1060ecad5bb47d7e12fc5d8b903f24465444810e4e7f822026a7935d4e355",
-        "module.json": "ad5abd757006b15dea6b9f5851e1302fd812bf318394f793af5671d750ac026a"
+        "index.js": "14ba7254517a7503c6011259c7d1c7bec9a3721b94dfb783c6c4e7fbed1d8dee",
+        "module.json": "9c2d6fe5e9b9907a8de15ab68387675cf0e29a37fa3ddf628f276aacc9d7065e"
     },
     "defs": {
         "C_CANCEL_SKILL": 3
