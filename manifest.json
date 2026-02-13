@@ -1,0 +1,9 @@
+{
+    "files": {
+        "index.js": "e8f1060ecad5bb47d7e12fc5d8b903f24465444810e4e7f822026a7935d4e355",
+        "module.json": "ad5abd757006b15dea6b9f5851e1302fd812bf318394f793af5671d750ac026a"
+    },
+    "defs": {
+        "C_CANCEL_SKILL": 3
+    }
+}
